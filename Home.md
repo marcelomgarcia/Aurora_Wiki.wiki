@@ -14,7 +14,7 @@ I would like to include some basic firewall configuration. That is, open or maki
 
 ## Users
 
-To create a user use the _Admin_ link on top right part of the page. Then, use the link _User manager_, to create users. The first table lists the current users on the Wiki, and below is the option to add ausers. 
+To create a user use the _Admin_ link on top right part of the page. Then, use the link _User manager_, to create users. The first table lists the current users on the Wiki, and below is the option to add ausers.
 
 ### Groups
 
