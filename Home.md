@@ -14,7 +14,11 @@ I would like to include some basic firewall configuration. That is, open or maki
 
 ## Users
 
-How to create and manage users. Separation between end users and administrators. Different side bars for different group of users or section.
+To create a user use the _Admin_ link on top right part of the page. Then, use the link _User manager_, to create users. The first table lists the current users on the Wiki, and below is the option to add ausers. 
+
+### Groups
+
+Separation between end users and administrators. Different side bars for different group of users or section.
 
 ## Themes
 
