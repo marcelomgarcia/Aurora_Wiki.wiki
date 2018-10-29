@@ -18,7 +18,11 @@ To create a user use the _Admin_ link on top right part of the page. Then, use t
 
 ### Groups
 
-Separation between end users and administrators. Different side bars for different group of users or section.
+To create a new group simply add that group to the user groups. Groups can be used with ACL to control which pages a user or a group can access.
+
+## ACL
+
+We use ACL (Access Control List) to control what each user or group can see or edit.
 
 ## Themes
 
